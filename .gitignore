@@ -1,0 +1,14 @@
+# Secrets, config and artefacts must never be committed
+*.key
+*.pem
+*.crt
+*.p12
+*.pfx
+config.json
+certs/
+logs/
+*.log
+*.exe
+*.zip
+dist/
+SHA256SUMS.txt

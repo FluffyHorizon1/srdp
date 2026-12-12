@@ -1,0 +1,43 @@
+SCS Non-Commercial Open Source License v1.0
+
+Copyright (c) 2026 Finnian Bond / Secured Cyber Solutions Ltd. All rights reserved
+except as expressly granted below. The copyright in SRDP (the "Software") is and
+remains owned by Finnian Bond and Secured Cyber Solutions Ltd (together, the "Owners").
+
+1. GRANT. Subject to this licence, you may, free of charge, use, copy, study,
+   modify, and redistribute the Software and your modifications, in source and
+   binary form, for NON-COMMERCIAL PURPOSES ONLY.
+
+2. NO COMMERCIAL USE. Nobody may use the Software, or anything derived from it,
+   for a commercial purpose or to make a profit. This prohibition applies to
+   everyone WITHOUT EXCEPTION, expressly including the Owners and Secured Cyber
+   Solutions Ltd itself, its directors, employees, affiliates and customers acting
+   for it. "Commercial purpose" includes, without limitation: (a) selling,
+   licensing, sub-licensing, renting or charging for the Software or access to
+   it; (b) bundling it in, or using it to deliver, a paid product, service,
+   subscription, hosting or support offering; (c) using it in the operation of a
+   business or for-profit organisation for the purpose of generating revenue or
+   other commercial advantage; (d) offering it as a managed or hosted service;
+   and (e) any use whose purpose is to obtain monetary compensation. Personal use,
+   education, academic research, and use by registered charities or hobbyists
+   with no revenue connection are non-commercial.
+
+3. CONDITIONS. When you redistribute the Software or a modified version, you must
+   (a) include this licence text and the copyright notice, (b) clearly state any
+   changes you made, (c) distribute it free of charge under this same licence,
+   and (d) not remove or obscure the attribution to the Owners.
+
+4. NO OTHER RIGHTS. No trade mark, name or logo rights are granted. No patent
+   licence is granted for any commercial purpose. Any use not permitted above is
+   prohibited. If you breach this licence, your rights under it end automatically.
+
+5. NO WARRANTY. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+   EXPRESS OR IMPLIED, INCLUDING FITNESS FOR A PARTICULAR PURPOSE, MERCHANTABILITY
+   AND NON-INFRINGEMENT. IN NO EVENT SHALL THE OWNERS BE LIABLE FOR ANY CLAIM,
+   DAMAGES OR OTHER LIABILITY ARISING FROM THE SOFTWARE OR ITS USE. You are
+   responsible for the security of your own deployment.
+
+6. GOVERNING LAW. This licence is governed by the laws of England and Wales.
+
+Note: because it forbids commercial use, this is a source-available,
+non-commercial licence and is not an OSI-approved "open source" licence.
